@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.1.0"
+  version: "1.2.0"
   python_min: "3.12"
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/q/qpe-toolbox/qpe_toolbox-${{ version }}.tar.gz
-  sha256: 60b6a5db826cfc36fa2c42a7f52e816e5a093ebc9ea42fef1c404a0489b6caf9
+  sha256: e3b9027a456a170314289fc46d24d7882954cb7e071d6c51942167f654a13cb9
 
 build:
   number: 0
