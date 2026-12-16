@@ -44,6 +44,10 @@ tests:
   - python:
       imports:
         - qpe_toolbox
+        - qpe_toolbox.circuit
+        - qpe_toolbox.estimation
+        - qpe_toolbox.hamiltonian
+        - qpe_toolbox.tensor
       pip_check: true
       python_version:
         - ${{ python_min }}.*
