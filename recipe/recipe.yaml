@@ -55,7 +55,8 @@ about:
     - NOTICE.txt
     - LICENSE.txt
   homepage: https://pypi.org/project/qpe-toolbox/
-  documentation: https://quobly-sw.github.io/qpe-toolbox
+  repository: https://github.com/Quobly/qpe-toolbox
+  documentation: https://qpe-toolbox.quobly.io/
 
 extra:
   recipe-maintainers:
